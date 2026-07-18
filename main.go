@@ -44,7 +44,7 @@ func Validate(config string) error {
 	}
 
 	if conf.Mailbox == "" {
-		return fmt.Errorf("mailbox is required; got %q", conf.Password)
+		return fmt.Errorf("mailbox is required; got %q", conf.Mailbox)
 	}
 
 	return nil
